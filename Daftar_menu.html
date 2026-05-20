@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Restoran Modern</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+      background:#f6f2eb;
+      color:#333;
+    }
+
+    header{
+      height:350px;
+      background:
+      linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+      url('https://images.unsplash.com/photo-1546549032-9571cd6b27df?q=80&w=1200');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+    }
+
+    header h1{
+      font-size:55px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:20px;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    .menu-title{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .menu-title h2{
+      font-size:40px;
+      color:#7a4b2b;
+    }
+
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:230px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h3{
+      font-size:28px;
+      color:#8b5e3c;
+      margin-bottom:10px;
+    }
+
+    .price{
+      color:#d35400;
+      font-size:24px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .desc{
+      line-height:1.7;
+      color:#555;
+    }
+
+    .scan-section{
+      margin-top:60px;
+      background:white;
+      border-radius:20px;
+      padding:40px;
+      text-align:center;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .scan-section h2{
+      margin-bottom:15px;
+      color:#7a4b2b;
+      font-size:36px;
+    }
+
+    .scan-section p{
+      margin-bottom:20px;
+      color:#555;
+    }
+
+    .qr img{
+      width:220px;
+      height:220px;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      background:#7a4b2b;
+      color:white;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:40px;
+      }
+
+      .menu-title h2{
+        font-size:32px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <h1>Menu Restoran Aminin</h1>
+      <p>Nikmati hidangan spesial dengan rasa premium</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="menu-title">
+      <h2>Daftar Menu</h2>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- Fusili Carbonara -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=1200" alt="Fusili Carbonara">
+
+        <div class="card-content">
+          <h3>Fusili Carbonara</h3>
+
+          <div class="price">
+            Rp 12.000
+          </div>
+
+          <div class="desc">
+            Pasta fusili creamy dengan saus carbonara premium,
+            dipadukan smoked beef, dan taburan parsley segar.
+            Memiliki rasa gurih, creamy, dan sangat lezat.
+          </div>
+        </div>
+      </div>
+
+      <!-- Puding -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=1200" alt="Puding">
+
+        <div class="card-content">
+          <h3>Jellycious</h3>
+
+          <div class="price">
+            Rp 7.000
+          </div>
+
+          <div class="desc">
+            Puding lembut dengan rasa manis,
+            disajikan dingin dengan fla.
+            Cocok sebagai dessert favorit.
+          </div>
+        </div>
+      </div>
+
+      <!-- Lemon Ice Tea -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1200" alt="Lemon Ice Tea">
+
+        <div class="card-content">
+          <h3>Lemon Splash</h3>
+
+          <div class="price">
+            Rp 10.000
+          </div>
+
+          <div class="desc">
+            Minuman teh lemon segar dengan perpaduan
+            rasa manis dan asam yang menyegarkan.
+            Disajikan dingin dengan es batu pilihan.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+</body>
+</html>
